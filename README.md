@@ -23,6 +23,8 @@ These papers study how algebraic cycles represent cohomology classes, how small 
 | [Arithmetic specialization of intersection ranks with growing degree bounds](Arithmetic-Specialization-of-Intersection-Ranks.pdf) | 2026-12-28 | [10.5281/zenodo.25707816](https://doi.org/10.5281/zenodo.25707816) | — |
 | [Degree thresholds for algebraic cycles on powers of ordinary elliptic curves](Elliptic-Cycle-Thresholds.pdf) | 2026-12-28 | [10.5281/zenodo.25708743](https://doi.org/10.5281/zenodo.25708743) | — |
 | [Fields of definition for cycles on Fermat hypersurfaces of degree 3ℓ](Fermat-Cycle-Fields.pdf) | 2026-12-28 | [10.5281/zenodo.25692377](https://doi.org/10.5281/zenodo.25692377) | [Lean 4](https://github.com/CrabResearch/fermat-3l-cycle-fields-lean4) · [cache](https://github.com/CrabResearch/fermat-3l-cycle-fields-lean4/releases/tag/proof-cache-cc0637eadf67-linux) |
+| [Cycle degrees and finite tests on a rank-one orbit of CM abelian eightfolds](Cycle-Degrees-and-Finite-Tests-on-CM-Eightfolds.pdf) | 2026-12-28 | [10.5281/zenodo.25715848](https://doi.org/10.5281/zenodo.25715848) | [Lean 4](https://github.com/CrabResearch/cm-orbit-eightfold-lattices-lean4) · [cache](https://github.com/CrabResearch/cm-orbit-eightfold-lattices-lean4/releases/tag/proof-cache-1fcf15d87be5-linux) |
+| [Subvarieties of general type on Fermat hypersurfaces](Subvarieties-of-General-Type-on-Fermat-Hypersurfaces.pdf) | 2026-12-28 | [10.5281/zenodo.25715393](https://doi.org/10.5281/zenodo.25715393) | [Lean 4](https://github.com/CrabResearch/fermat-general-type-supports-lean4) · [cache](https://github.com/CrabResearch/fermat-general-type-supports-lean4/releases/tag/proof-cache-a7dcf7e7aa91-linux) |
 
 ## Reuse and verification
 
