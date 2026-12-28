@@ -17,6 +17,7 @@ These papers study how algebraic cycles represent cohomology classes, how small 
 
 | Paper | Published | Archive |
 | --- | --- | --- |
+| [Algebraic cycles from finite jets and reductions of constant-rank matrices](Algebraic-Cycles-Constant-Rank-Matrices.pdf) | 2026-12-28 | [10.5281/zenodo.25714749](https://doi.org/10.5281/zenodo.25714749) |
 | [Low-degree cycle classes on special fibres of projective families](Low-Degree-Cycle-Classes.pdf) | 2026-12-28 | [10.5281/zenodo.25704584](https://doi.org/10.5281/zenodo.25704584) |
 | [Small Hodge classes on powers along a CM isogeny orbit](Small-Hodge-Classes.pdf) | 2026-12-28 | [10.5281/zenodo.25692460](https://doi.org/10.5281/zenodo.25692460) |
 | [Arithmetic specialization of intersection ranks with growing degree bounds](Arithmetic-Specialization-of-Intersection-Ranks.pdf) | 2026-12-28 | [10.5281/zenodo.25707816](https://doi.org/10.5281/zenodo.25707816) |
