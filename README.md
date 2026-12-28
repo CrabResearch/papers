@@ -8,6 +8,7 @@ These papers study how algebraic cycles represent cohomology classes, how small 
 
 | Paper | Published | Archive |
 | --- | --- | --- |
+| [Integral Hodge classes and minimum degrees on cyclic Prym varieties](Integral-Hodge-Classes-Cyclic-Pryms.pdf) | 2026-12-28 | [10.5281/zenodo.25712874](https://doi.org/10.5281/zenodo.25712874) |
 | [Cup products on Schoen surfaces and the ranks of Weil classes](Schoen-Weil-Cup-Products.pdf) | 2026-12-28 | [10.5281/zenodo.25692480](https://doi.org/10.5281/zenodo.25692480) |
 | [Four-sheeted correspondences and Weil classes on a product of elliptic curves](Four-Sheeted-Correspondences.pdf) | 2026-12-28 | [10.5281/zenodo.25706138](https://doi.org/10.5281/zenodo.25706138) |
 | [Incidence relations and first-order obstructions for Weil cycles](Weil-Cycles-and-First-Order-Obstructions.pdf) | 2026-12-28 | [10.5281/zenodo.25709364](https://doi.org/10.5281/zenodo.25709364) |
